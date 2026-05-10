@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atai Script | סקריפטים לכל משחק</title>
+    <style>
+        :root {
+            --primary: #00ff96;
+            --bg: #0d0d0d;
+            --card-bg: #1a1a1a;
+            --text: #ffffff;
+            --discord: #5865F2;
+            --warning: #ff4d4d;
+            --tiktok-cyan: #00f2ea;
+            --tiktok-pink: #ff0050;
+            --guarantee: #3b82f6;
+        }
+
+        @keyframes pulseGlow {
+            0% { text-shadow: 0 0 10px rgba(0, 255, 150, 0.4); }
+            50% { text-shadow: 0 0 20px rgba(0, 255, 150, 0.8); }
+            100% { text-shadow: 0 0 10px rgba(0, 255, 150, 0.4); }
+        }
+
+        body {
+            background-color: var(--bg);
+            color: var(--text);
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        header {
+            width: 100%;
+            padding: 60px 20px;
+            text-align: center;
+            background: linear-gradient(180deg, #151515 0%, var(--bg) 100%);
+            border-bottom: 3px solid var(--primary);
+        }
+
+        h1 {
+            margin: 0;
+            font-size: 3.5rem;
+            color: var(--primary);
+            animation: pulseGlow 3s infinite ease-in-out;
+            text-transform: uppercase;
+        }
+
+        .container {
+            max-width: 800px;
+            width: 90%;
+            margin: 50px auto;
+            text-align: center;
+        }
+
+        .custom-title-section {
+            background: #222;
+            padding: 20px;
+            border-radius: 15px;
+            border-right: 5px solid var(--primary);
+            margin-bottom: 30px;
+            position: relative;
+        }
+
+        .badge {
+            background: var(--primary);
+            color: black;
+            padding: 2px 8px;
+            border-radius: 4px;
+            font-size: 0.8rem;
+            font-weight: bold;
+            vertical-align: middle;
+            margin-right: 10px;
+        }
+
+        .tiktok-section {
+            background: linear-gradient(90deg, var(--tiktok-cyan), var(--tiktok-pink));
+            padding: 2px;
+            border-radius: 20px;
+            margin-bottom: 30px;
+            transition: transform 0.3s ease;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+        }
+
+        .tiktok-section:hover {
+            transform: scale(1.02);
+        }
+
+        .tiktok-content {
+            background: #000;
+            padding: 25px;
+            border-radius: 18px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .tiktok-id {
+            font-size: 2.2rem;
+            font-weight: 900;
+            color: #fff;
+            direction: ltr;
+            text-shadow: 1px 1px var(--tiktok-pink), -1px -1px var(--tiktok-cyan);
+        }
+
+        .results-card {
+            background: var(--card-bg);
+            padding: 40px;
+            border-radius: 25px;
+            border: 1px solid #222;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+            margin-bottom: 40px;
+        }
+
+        .results-list {
+            list-style: none;
+            padding: 0;
+            text-align: right;
+            margin: 30px 0;
+        }
+
+        .results-list li {
+            font-size: 1.4rem;
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .results-list li::before {
+            content: '🚀';
+            font-size: 1.6rem;
+        }
+
+        .important-note {
+            background: rgba(255, 77, 77, 0.1);
+            border: 1px solid var(--warning);
+            padding: 15px;
+            border-radius: 10px;
+            margin: 20px 0;
+            font-weight: bold;
+            color: #ffcccc;
+        }
+
+        .guarantee-box {
+            background: rgba(59, 130, 246, 0.1);
+            border: 1px solid var(--guarantee);
+            padding: 15px;
+            border-radius: 10px;
+            margin: 20px 0;
+            font-weight: bold;
+            color: #bfdbfe;
+            text-align: center;
+        }
+
+        .price-section {
+            background: linear-gradient(135deg, #ffcc00 0%, #ff9900 100%);
+            padding: 15px 30px;
+            border-radius: 50px;
+            display: inline-block;
+            margin: 20px 0;
+            box-shadow: 0 5px 15px rgba(255, 204, 0, 0.3);
+        }
+
+        .price-text {
+            font-size: 2.2rem;
+            font-weight: 900;
+            color: #000;
+        }
+
+        .discord-box {
+            background-color: var(--discord);
+            padding: 30px;
+            border-radius: 20px;
+            margin-top: 20px;
+            transition: transform 0.3s ease;
+            cursor: pointer;
+            display: inline-block;
+            width: 100%;
+            box-sizing: border-box;
+        }
+
+        .discord-box:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(88, 101, 242, 0.3);
+        }
+
+        .discord-username {
+            font-size: 2.2rem;
+            font-weight: bold;
+            letter-spacing: 1px;
+            direction: ltr;
+        }
+
+        footer {
+            margin-top: auto;
+            padding: 40px;
+            color: #444;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>ATAI SCRIPT</h1>
+        <p style="font-size: 1.2rem; color: var(--primary); opacity: 0.8;">הפתרונות הטובים ביותר לכל משחק ברובלוקס</p>
+    </header>
+
+    <div class="container">
+        
+        <div class="custom-title-section">
+            <h2 style="margin:0;"><span class="badge">PREMIUM</span> התאמה אישית מלאה!</h2>
+            <p>יוצרים לכם סקריפט עם כותרת ושם שאתם רוצים!</p>
+        </div>
+
+        <div class="tiktok-section">
+            <div class="tiktok-content">
+                <p style="margin:0; color: var(--tiktok-cyan); font-weight: bold;">עמוד טיקטוק לתוצאות והוכחות:</p>
+                <span class="tiktok-id">@ataiscripts</span>
+            </div>
+        </div>
+
+        <div class="results-card">
+            <h2 style="font-size: 2rem; border-bottom: 1px solid #333; padding-bottom: 15px;">מה אתם מקבלים?</h2>
+            
+            <ul class="results-list">
+                <li>סקריפטים לכל משחק שבא לכם ברובלוקס!</li>
+                <li>שינוי כותרת הסקריפט לשם שאתם בוחרים.</li>
+                <li>מערכות Aimbot, Fly ו-Speed מותאמות אישית.</li>
+                <li>מעקף (Bypass) חזק ששומר עליכם.</li>
+            </ul>
+
+            <div class="important-note">
+                שימו לב: אם יש לכם סקריפט Velocity, Xeno או כל דבר אחר שאתם משתמשים בו - נא לרשום כדי שהסקריפט יעבוד!
+            </div>
+
+            <div class="guarantee-box">
+                🛡️ אחריות: אם יש בעיה עם הסקריפט, תקבלו חדש שעובד ב-100% וזה בלי החזר כספי!
+            </div>
+
+            <div class="price-section">
+                <div class="price-text">10 ש"ח בלבד</div>
+            </div>
+        </div>
+
+        <div class="discord-box">
+            <div style="margin-bottom:10px;">לרכישה פנו בדיסקורד:</div>
+            <div class="discord-username">itsfrozy</div>
+        </div>
+
+    </div>
+
+    <footer>
+        &copy; 2026 Atai Script Store
+    </footer>
+
+</body>
+</html>
